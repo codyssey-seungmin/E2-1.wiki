@@ -36,7 +36,8 @@
 
 5\. 시스템 구성
 
-![ASCII diagram][image3]  
+<img width="935" height="385" alt="스크린샷 2026-11-22 161237" src="https://github.com/user-attachments/assets/4941849f-ad96-47f6-935c-9ee58e265b99" />
+
 6\. 기대 효과
 
 * **사용자 관점:**  
